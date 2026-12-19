@@ -1,0 +1,7 @@
+# Your statements and reports stay on your computer.
+*.csv
+!examples/*.csv
+report.html
+statements/
+__pycache__/
+.pytest_cache/

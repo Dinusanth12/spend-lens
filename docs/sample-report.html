@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spending report</title>
+<style>
+:root { --bg:#0C0E12; --surface:#14171C; --ink:#ECEFF3; --muted:#9aa3ad; --line:rgba(236,239,243,.09); --accent:#34D39A; --warn:#F08A6C; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; padding:clamp(1rem,4vw,3rem); }
+main { max-width:1000px; margin:0 auto; }
+h1 { font:500 clamp(1.8rem,4vw,2.6rem)/1.1 Georgia,serif; }
+h2 { font:500 1.3rem Georgia,serif; margin:2.4rem 0 .3rem; }
+.sub, .muted { color:var(--muted); }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:.8rem; margin-top:1.4rem; }
+.card { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:1rem 1.1rem; }
+.card b { display:block; font:500 1.6rem Georgia,serif; }
+.card span { color:var(--muted); font-size:.85rem; }
+table { width:100%; border-collapse:collapse; margin-top:.8rem; }
+th, td { text-align:left; padding:.5rem .6rem; border-bottom:1px solid var(--line); vertical-align:middle; }
+th { color:var(--muted); font-weight:600; font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; }
+.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.barcell { width:32%; }
+.bar { height:10px; background:var(--accent); border-radius:0 4px 4px 0; }
+.barcell span { display:block; font-size:.78rem; margin-top:.25rem; }
+tr:hover td { background:rgba(236,239,243,.03); }
+.up, .over, .neg { color:var(--warn); } .down { color:var(--accent); }
+code { background:var(--surface); padding:.1rem .35rem; border-radius:5px; }
+footer { margin-top:2.6rem; color:var(--muted); font-size:.85rem; }
+@media print { body { background:#fff; color:#000; } .card { background:#fff; } }
+</style></head><body><main>
+<h1>Spending report</h1>
+<p class="sub">Aug 02, 2026 to Nov 29, 2026</p>
+<div class="cards">
+  <div class="card"><b>$3,114.40</b><span>spent in total</span></div>
+  <div class="card"><b>$778.60</b><span>spent per month on average</span></div>
+  <div class="card"><b>$11,600.00</b><span>money in</span></div>
+  <div class="card"><b>$155.39</b><span>a month in repeating charges</span></div>
+</div>
+
+<h2>Month by month</h2>
+<table><thead><tr><th>Month</th><th class="num">Spent</th><th class="num">Money in</th><th class="num">Net</th><th>Compared</th></tr></thead>
+<tbody><tr title="Aug 2026: spent $748.05, money in $2,900.00"><td>Aug 2026</td><td class="num">$748.05</td><td class="num">$2,900.00</td><td class="num ">$2,151.95</td><td class="barcell"><div class="bar" style="width:86.3%"></div></td></tr><tr title="Sep 2026: spent $718.59, money in $2,900.00"><td>Sep 2026</td><td class="num">$718.59</td><td class="num">$2,900.00</td><td class="num ">$2,181.41</td><td class="barcell"><div class="bar" style="width:82.9%"></div></td></tr><tr title="Oct 2026: spent $781.27, money in $2,900.00"><td>Oct 2026</td><td class="num">$781.27</td><td class="num">$2,900.00</td><td class="num ">$2,118.73</td><td class="barcell"><div class="bar" style="width:90.2%"></div></td></tr><tr title="Nov 2026: spent $866.49, money in $2,900.00"><td>Nov 2026</td><td class="num">$866.49</td><td class="num">$2,900.00</td><td class="num ">$2,033.51</td><td class="barcell"><div class="bar" style="width:100.0%"></div></td></tr></tbody></table>
+
+<h2>Where it went in Nov 2026</h2>
+<p class="sub">Each category compared with your average over the 3 months before.</p>
+<table><thead><tr><th>Category</th><th class="num">Nov 2026</th><th class="num">Monthly average</th><th class="num">Change</th><th>Compared</th></tr></thead>
+<tbody><tr title="Groceries: $322.96 this month"><td>Groceries</td><td class="num">$322.96</td><td class="num">$368.87</td><td class="num"><span class="down">-$45.91</span></td><td class="barcell"><div class="bar" style="width:100.0%"></div><span class="muted">$27.04 left of $350.00</span></td></tr><tr title="Eating out: $185.61 this month"><td>Eating out</td><td class="num">$185.61</td><td class="num">$116.93</td><td class="num"><span class="up">+$68.68</span></td><td class="barcell"><div class="bar" style="width:57.5%"></div><span class="muted">$14.39 left of $200.00</span></td></tr><tr title="Shopping: $112.38 this month"><td>Shopping</td><td class="num">$112.38</td><td class="num">$58.21</td><td class="num"><span class="up">+$54.17</span></td><td class="barcell"><div class="bar" style="width:34.8%"></div></td></tr><tr title="Health and fitness: $63.27 this month"><td>Health and fitness</td><td class="num">$63.27</td><td class="num">$63.27</td><td class="num"><span class="muted">same</span></td><td class="barcell"><div class="bar" style="width:19.6%"></div></td></tr><tr title="Phone and internet: $55.37 this month"><td>Phone and internet</td><td class="num">$55.37</td><td class="num">$55.37</td><td class="num"><span class="muted">same</span></td><td class="barcell"><div class="bar" style="width:17.1%"></div></td></tr><tr title="Transit: $49.90 this month"><td>Transit</td><td class="num">$49.90</td><td class="num">$49.90</td><td class="num"><span class="muted">same</span></td><td class="barcell"><div class="bar" style="width:15.5%"></div></td></tr><tr title="Subscriptions: $32.75 this month"><td>Subscriptions</td><td class="num">$32.75</td><td class="num">$32.75</td><td class="num"><span class="muted">same</span></td><td class="barcell"><div class="bar" style="width:10.1%"></div></td></tr><tr title="Entertainment: $31.50 this month"><td>Entertainment</td><td class="num">$31.50</td><td class="num">$0.00</td><td class="num"><span class="muted">new</span></td><td class="barcell"><div class="bar" style="width:9.8%"></div></td></tr><tr title="Uncategorized: $8.75 this month"><td>Uncategorized</td><td class="num">$8.75</td><td class="num">$0.00</td><td class="num"><span class="muted">new</span></td><td class="barcell"><div class="bar" style="width:2.7%"></div></td></tr><tr title="Bank fees: $4.00 this month"><td>Bank fees</td><td class="num">$4.00</td><td class="num">$4.00</td><td class="num"><span class="muted">same</span></td><td class="barcell"><div class="bar" style="width:1.5%"></div></td></tr></tbody></table>
+<p class="muted">1 merchant has no category yet. Run <code>python spend.py uncategorized</code> and add their names to rules.toml.</p>
+
+<h2>Charges that repeat every month</h2>
+<p class="sub">Same merchant, steady price, at least three months. Cancel the ones you forgot about.</p>
+<table><thead><tr><th>Merchant</th><th>Category</th><th class="num">Per month</th><th class="num">Months seen</th><th class="num">Per year</th><th>Last charge</th></tr></thead>
+<tbody><tr><td>Goodlife Clubs</td><td>Health and fitness</td><td class="num">$63.27</td><td class="num">4</td><td class="num">$759.24</td><td>2026-11-15</td></tr><tr><td>Rogers</td><td>Phone and internet</td><td class="num">$55.37</td><td class="num">4</td><td class="num">$664.44</td><td>2026-11-10</td></tr><tr><td>Netflix</td><td>Subscriptions</td><td class="num">$20.33</td><td class="num">4</td><td class="num">$243.96</td><td>2026-11-03</td></tr><tr><td>Spotify</td><td>Subscriptions</td><td class="num">$12.42</td><td class="num">4</td><td class="num">$149.04</td><td>2026-11-06</td></tr><tr><td>Monthly Fee</td><td>Bank fees</td><td class="num">$4.00</td><td class="num">4</td><td class="num">$48.00</td><td>2026-11-11</td></tr></tbody></table>
+
+<h2>Where you spend the most</h2>
+<table><thead><tr><th>Merchant</th><th>Category</th><th class="num">Purchases</th><th class="num">Total</th></tr></thead>
+<tbody><tr><td>Walmart Store</td><td>Groceries</td><td class="num">14</td><td class="num">$742.16</td></tr><tr><td>No Frills</td><td>Groceries</td><td class="num">7</td><td class="num">$337.83</td></tr><tr><td>Freshco</td><td>Groceries</td><td class="num">6</td><td class="num">$255.51</td></tr><tr><td>Goodlife Clubs</td><td>Health and fitness</td><td class="num">4</td><td class="num">$253.08</td></tr><tr><td>Rogers</td><td>Phone and internet</td><td class="num">4</td><td class="num">$221.48</td></tr><tr><td>Presto Auto</td><td>Transit</td><td class="num">20</td><td class="num">$199.60</td></tr><tr><td>Pizza Pizza</td><td>Eating out</td><td class="num">9</td><td class="num">$177.63</td></tr><tr><td>Best Buy</td><td>Shopping</td><td class="num">2</td><td class="num">$176.43</td></tr><tr><td>Uber Canada</td><td>Eating out</td><td class="num">6</td><td class="num">$117.12</td></tr><tr><td>Dollarama</td><td>Shopping</td><td class="num">2</td><td class="num">$110.57</td></tr><tr><td>Osmows Shawarma</td><td>Eating out</td><td class="num">5</td><td class="num">$101.38</td></tr><tr><td>Tim Hortons</td><td>Eating out</td><td class="num">7</td><td class="num">$98.83</td></tr><tr><td>Loblaws</td><td>Groceries</td><td class="num">2</td><td class="num">$94.08</td></tr><tr><td>Netflix</td><td>Subscriptions</td><td class="num">4</td><td class="num">$81.32</td></tr><tr><td>Spotify</td><td>Subscriptions</td><td class="num">4</td><td class="num">$49.68</td></tr></tbody></table>
+
+<footer>Made with spend-lens on your own computer. Nothing was uploaded.</footer>
+</main></body></html>

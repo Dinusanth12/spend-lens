@@ -1,0 +1,32 @@
+# Each purchase goes to the FIRST category whose keywords appear in its description (case-insensitive).
+# Order matters: "uber eats" sits in Eating out above "uber" in Transit, "taco bell" above "bell".
+
+[categories]
+"Eating out" = ["uber eats", "ubereats", "doordash", "skipthedishes", "skip the dishes", "mcdonald", "tim hortons",
+                "starbucks", "a&w", "subway", "chipotle", "popeyes", "taco bell", "wendy", "burger king",
+                "pizza", "osmow", "barburrito", "mary brown", "harvey", "restaurant", "cafe", "sushi", "shawarma"]
+"Groceries" = ["loblaws", "no frills", "nofrills", "freshco", "food basics", "metro ", "sobeys", "fortinos", "longo",
+               "walmart", "costco", "real canadian superstore", "superstore", "farm boy", "t&t", "adonis", "foodland"]
+"Transit" = ["presto", "ttc", "go transit", "metrolinx", "uber", "lyft", "hsr"]
+"Gas" = ["petro-canada", "petro canada", "esso", "shell", "pioneer", "ultramar", "husky", "circle k"]
+"Subscriptions" = ["netflix", "spotify", "disney", "crave", "amazon prime", "prime video", "apple.com/bill", "youtube",
+                   "google one", "openai", "chatgpt", "anthropic", "claude.ai", "xbox", "playstation", "nintendo", "audible"]
+"Phone and internet" = ["rogers", "bell canada", "bell mobility", "telus", "fido", "koodo", "freedom mobile", "virgin plus",
+                        "public mobile", "chatr", "lucky mobile", "teksavvy"]
+"Health and fitness" = ["goodlife", "fit4less", "planet fitness", "anytime fitness", "shoppers drug", "rexall", "pharmacy",
+                        "dental", "physio", "optical"]
+"Shopping" = ["amazon", "amzn", "best buy", "winners", "marshalls", "h&m", "zara", "uniqlo", "shein", "temu",
+              "canadian tire", "dollarama", "ikea", "sport chek", "apple store", "staples", "indigo"]
+"School" = ["mcmaster", "campus store", "titles bookstore", "avenue", "pearson", "mcgraw"]
+"Bank fees" = ["service charge", "monthly fee", "nsf", "overdraft", "interest charge", "annual fee"]
+"Entertainment" = ["cineplex", "ticketmaster", "steam", "eventbrite", "bowling", "arcade"]
+
+# Lines that are not spending: moving money between your own accounts, paying off your card.
+[ignore]
+patterns = ["payment - thank you", "payment thank you", "transfer to", "transfer from", "online banking transfer",
+            "online transfer", "credit card payment", "visa payment", "mastercard payment"]
+
+# Optional monthly limits. The report shows how much is left or how far over you went.
+[budget]
+"Eating out" = 200
+"Groceries" = 350
