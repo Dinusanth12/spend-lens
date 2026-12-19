@@ -1,6 +1,6 @@
 # spend-lens
 
-[![tests](https://github.com/Dinusanth12/spend-lens/actions/workflows/tests.yml/badge.svg)](https://github.com/Dinusanth12/spend-lens/actions/workflows/tests.yml)
+[![ci](https://github.com/Dinusanth12/spend-lens/actions/workflows/ci.yml/badge.svg)](https://github.com/Dinusanth12/spend-lens/actions/workflows/ci.yml)
 
 Turns the CSV files your bank lets you download into one spending report you can read in a minute: where the money went this month compared with your usual, which charges repeat every month, and where you spend the most.
 
